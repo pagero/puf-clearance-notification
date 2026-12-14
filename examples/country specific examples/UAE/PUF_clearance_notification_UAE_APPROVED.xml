@@ -70,6 +70,10 @@
                                 <puf:ReferencedDocumentInterchangeID>
                                     <cbc:ID>987654321</cbc:ID>
                                 </puf:ReferencedDocumentInterchangeID>
+                                <!-- The clearance reference ID assigned by the authority. -->
+                                <puf:ClearanceReferenceID>
+                                    <cbc:ID>ab4e26d2-82dc-49c4-90b2-2f842830b253</cbc:ID>
+                                </puf:ClearanceReferenceID>
                             </puf:ResponseExtension>
                         </puf:PageroExtension>
                     </ext:ExtensionContent>
