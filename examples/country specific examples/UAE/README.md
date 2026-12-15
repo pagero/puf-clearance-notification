@@ -32,6 +32,12 @@ The response code returned by the authority (`AP` or `RE`) is repeated in the fi
 as `cbc:StatusReasonCode`. For a negative response, the overall description and each issue follow
 in further `cac:Status` elements.
 
+## Assigned clearance ID (UUID)
+
+C2 generates the clearance ID in UUID format for the reported Tax Data Document. This identifier is
+distinct from the seller's invoice ID and the PUF interchange ID; retain it for reference when
+tracking the document with the authority.
+
 > **Note on the REJECTED example:** This is not an outcome a customer should normally expect to
 > receive. A correct, schema- and rule-compliant business file prevents a rejection clearance
 > notification. The REJECTED example is provided only to illustrate the structure of a negative
